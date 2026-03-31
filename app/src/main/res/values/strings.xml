@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Hotel Booking</string>
+    <string name="title_home">Home</string>
+    <string name="title_bookings">Bookings</string>
+    <string name="title_profile">Profile</string>
+    <string name="title_hotel_detail">Hotel</string>
+    <string name="title_new_booking">New booking</string>
+    <string name="title_edit_booking">Edit booking</string>
+    <string name="search_city_hint">Filter by city</string>
+    <string name="all_cities">All cities</string>
+    <string name="availability_format">%1$d rooms left</string>
+    <string name="price_per_night">$%1$.0f / night</string>
+    <string name="rating_format">%1$.1f ★</string>
+    <string name="book_now">Book</string>
+    <string name="amenities">Amenities</string>
+    <string name="description">Description</string>
+    <string name="gallery">Gallery</string>
+    <string name="guest_name">Guest name</string>
+    <string name="check_in">Check-in</string>
+    <string name="check_out">Check-out</string>
+    <string name="save_booking">Save</string>
+    <string name="cancel_booking">Cancel booking</string>
+    <string name="upcoming_bookings">Upcoming</string>
+    <string name="past_bookings">Past</string>
+    <string name="empty_bookings">No bookings yet.</string>
+    <string name="empty_hotels">No hotels for this filter.</string>
+    <string name="name">Name</string>
+    <string name="email">Email</string>
+    <string name="phone">Phone</string>
+    <string name="save_profile">Save profile</string>
+    <string name="add_photo">Add profile photo</string>
+    <string name="add_gallery_image">Add to gallery</string>
+    <string name="my_gallery">My gallery</string>
+    <string name="edit">Edit</string>
+    <string name="status_label">Status: %1$s</string>
+    <string name="booking_dates_line">%1$s–%2$s</string>
+    <string name="booking_saved">Booking saved</string>
+    <string name="select_dates">Please select check-in and check-out dates</string>
+    <string name="back_to_home">Back to Home</string>
+    <string name="view_bookings">View bookings</string>
+    <string name="booking_done_message">Your booking is confirmed.</string>
+</resources>

@@ -1,0 +1,50 @@
+[
+    {
+        "merged": "com.hotelbooking.app-mergeDebugResources-3:/layout/fragment_booking_form.xml",
+        "source": "com.hotelbooking.app-main-6:/layout/fragment_booking_form.xml"
+    },
+    {
+        "merged": "com.hotelbooking.app-mergeDebugResources-3:/layout/item_booking_header.xml",
+        "source": "com.hotelbooking.app-main-6:/layout/item_booking_header.xml"
+    },
+    {
+        "merged": "com.hotelbooking.app-mergeDebugResources-3:/layout/item_booking_empty.xml",
+        "source": "com.hotelbooking.app-main-6:/layout/item_booking_empty.xml"
+    },
+    {
+        "merged": "com.hotelbooking.app-mergeDebugResources-3:/layout/activity_main.xml",
+        "source": "com.hotelbooking.app-main-6:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.hotelbooking.app-mergeDebugResources-3:/layout/item_profile_gallery.xml",
+        "source": "com.hotelbooking.app-main-6:/layout/item_profile_gallery.xml"
+    },
+    {
+        "merged": "com.hotelbooking.app-mergeDebugResources-3:/layout/fragment_home.xml",
+        "source": "com.hotelbooking.app-main-6:/layout/fragment_home.xml"
+    },
+    {
+        "merged": "com.hotelbooking.app-mergeDebugResources-3:/layout/fragment_bookings.xml",
+        "source": "com.hotelbooking.app-main-6:/layout/fragment_bookings.xml"
+    },
+    {
+        "merged": "com.hotelbooking.app-mergeDebugResources-3:/layout/fragment_hotel_detail.xml",
+        "source": "com.hotelbooking.app-main-6:/layout/fragment_hotel_detail.xml"
+    },
+    {
+        "merged": "com.hotelbooking.app-mergeDebugResources-3:/layout/item_gallery_image.xml",
+        "source": "com.hotelbooking.app-main-6:/layout/item_gallery_image.xml"
+    },
+    {
+        "merged": "com.hotelbooking.app-mergeDebugResources-3:/layout/item_hotel.xml",
+        "source": "com.hotelbooking.app-main-6:/layout/item_hotel.xml"
+    },
+    {
+        "merged": "com.hotelbooking.app-mergeDebugResources-3:/layout/fragment_profile.xml",
+        "source": "com.hotelbooking.app-main-6:/layout/fragment_profile.xml"
+    },
+    {
+        "merged": "com.hotelbooking.app-mergeDebugResources-3:/layout/item_booking_row.xml",
+        "source": "com.hotelbooking.app-main-6:/layout/item_booking_row.xml"
+    }
+]

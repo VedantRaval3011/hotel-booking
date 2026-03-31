@@ -1,0 +1,22 @@
+[
+  {
+    "name": "bookings_graph",
+    "navigationXmlIds": [],
+    "deepLinks": []
+  },
+  {
+    "name": "home_graph",
+    "navigationXmlIds": [],
+    "deepLinks": []
+  },
+  {
+    "name": "main_nav",
+    "navigationXmlIds": [],
+    "deepLinks": []
+  },
+  {
+    "name": "profile_graph",
+    "navigationXmlIds": [],
+    "deepLinks": []
+  }
+]

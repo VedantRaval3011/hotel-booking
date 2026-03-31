@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/bookings_nav_graph"
+    app:startDestination="@id/bookingsFragment">
+
+    <fragment
+        android:id="@+id/bookingsFragment"
+        android:name="com.hotelbooking.ui.fragments.BookingsFragment"
+        android:label="@string/title_bookings"
+        tools:layout="@layout/fragment_bookings">
+        <action
+            android:id="@+id/action_bookingsFragment_to_editBookingFormFragment"
+            app:destination="@id/editBookingFormFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/editBookingFormFragment"
+        android:name="com.hotelbooking.ui.fragments.EditBookingFormFragment"
+        android:label="@string/title_edit_booking"
+        tools:layout="@layout/fragment_booking_form">
+        <argument
+            android:name="bookingId"
+            app:argType="string" />
+    </fragment>
+</navigation>

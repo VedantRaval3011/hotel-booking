@@ -1,0 +1,20 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.hotelbooking.app-mergeDebugResources-2:/values-hdpi-v4/values-hdpi-v4.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\Vedant's laptop\\.gradle\\caches\\8.9\\transforms\\82f4bac2c9f9c11aae6b54a241049c37\\transformed\\appcompat-1.7.0\\res\\values-hdpi-v4\\values-hdpi-v4.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endLines": "6",
+                        "endColumns": "13",
+                        "endOffsets": "327"
+                    }
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,58 @@
+com.hotelbooking.app-pngs-0 C:\Dev\accenture\hotel-booking\app\build\generated\res\pngs\debug
+com.hotelbooking.app-resValues-1 C:\Dev\accenture\hotel-booking\app\build\generated\res\resValues\debug
+com.hotelbooking.app-packageDebugResources-2 C:\Dev\accenture\hotel-booking\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.hotelbooking.app-packageDebugResources-3 C:\Dev\accenture\hotel-booking\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.hotelbooking.app-debug-4 C:\Dev\accenture\hotel-booking\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.hotelbooking.app-debug-5 C:\Dev\accenture\hotel-booking\app\src\debug\res
+com.hotelbooking.app-main-6 C:\Dev\accenture\hotel-booking\app\src\main\res
+com.hotelbooking.app-lifecycle-livedata-core-2.8.7-7 C:\Users\Vedant's laptop\.gradle\caches\8.9\transforms\069b334558885706d0ddc08581ebbab8\transformed\lifecycle-livedata-core-2.8.7\res
+com.hotelbooking.app-lifecycle-livedata-ktx-2.8.7-8 C:\Users\Vedant's laptop\.gradle\caches\8.9\transforms\09abb850500869fcc1f0a1caf395c43f\transformed\lifecycle-livedata-ktx-2.8.7\res
+com.hotelbooking.app-customview-poolingcontainer-1.0.0-9 C:\Users\Vedant's laptop\.gradle\caches\8.9\transforms\1103531d43495900b59f885137781097\transformed\customview-poolingcontainer-1.0.0\res
+com.hotelbooking.app-emoji2-views-helper-1.3.0-10 C:\Users\Vedant's laptop\.gradle\caches\8.9\transforms\11c634f099804fc86580e3ad4ea9bfb2\transformed\emoji2-views-helper-1.3.0\res
+com.hotelbooking.app-tracing-1.2.0-11 C:\Users\Vedant's laptop\.gradle\caches\8.9\transforms\19d3670a69fcc2274ea3f960c823f835\transformed\tracing-1.2.0\res
+com.hotelbooking.app-navigation-ui-2.8.4-12 C:\Users\Vedant's laptop\.gradle\caches\8.9\transforms\1a67fff5d5918420aaeb8b60208b48ad\transformed\navigation-ui-2.8.4\res
+com.hotelbooking.app-emoji2-1.3.0-13 C:\Users\Vedant's laptop\.gradle\caches\8.9\transforms\1e3c573406ff82028d8453d31e5e1676\transformed\emoji2-1.3.0\res
+com.hotelbooking.app-coordinatorlayout-1.1.0-14 C:\Users\Vedant's laptop\.gradle\caches\8.9\transforms\200b3cdd4bb3f1da0e06df2c4f9dde2f\transformed\coordinatorlayout-1.1.0\res
+com.hotelbooking.app-navigation-runtime-2.8.4-15 C:\Users\Vedant's laptop\.gradle\caches\8.9\transforms\21ecf4314139a0a0f0837c4a58209dce\transformed\navigation-runtime-2.8.4\res
+com.hotelbooking.app-savedstate-ktx-1.2.1-16 C:\Users\Vedant's laptop\.gradle\caches\8.9\transforms\2a6e973cd76c4a9407cf2d1f8210e911\transformed\savedstate-ktx-1.2.1\res
+com.hotelbooking.app-coil-base-2.7.0-17 C:\Users\Vedant's laptop\.gradle\caches\8.9\transforms\34a06e74de66b543605a5a47e721ebd7\transformed\coil-base-2.7.0\res
+com.hotelbooking.app-lifecycle-livedata-core-ktx-2.8.7-18 C:\Users\Vedant's laptop\.gradle\caches\8.9\transforms\3e91ea0c534efd49e111af029b70bd61\transformed\lifecycle-livedata-core-ktx-2.8.7\res
+com.hotelbooking.app-startup-runtime-1.1.1-19 C:\Users\Vedant's laptop\.gradle\caches\8.9\transforms\420ad7784aec602e2784f19d89ab6733\transformed\startup-runtime-1.1.1\res
+com.hotelbooking.app-constraintlayout-2.2.0-20 C:\Users\Vedant's laptop\.gradle\caches\8.9\transforms\4d875d39b32ac3cadd2e9a293a5b130a\transformed\constraintlayout-2.2.0\res
+com.hotelbooking.app-core-1.15.0-21 C:\Users\Vedant's laptop\.gradle\caches\8.9\transforms\4fed76d0d1e300822cadec0dba61950f\transformed\core-1.15.0\res
+com.hotelbooking.app-appcompat-resources-1.7.0-22 C:\Users\Vedant's laptop\.gradle\caches\8.9\transforms\50601d52f027fd8d044381c07ffd38b2\transformed\appcompat-resources-1.7.0\res
+com.hotelbooking.app-window-1.0.0-23 C:\Users\Vedant's laptop\.gradle\caches\8.9\transforms\616189cf4bd2e88731ff2e7d07e78619\transformed\window-1.0.0\res
+com.hotelbooking.app-lifecycle-viewmodel-savedstate-2.8.7-24 C:\Users\Vedant's laptop\.gradle\caches\8.9\transforms\64e3b500f0cc08a10c2da1bb41208d5f\transformed\lifecycle-viewmodel-savedstate-2.8.7\res
+com.hotelbooking.app-lifecycle-livedata-2.8.7-25 C:\Users\Vedant's laptop\.gradle\caches\8.9\transforms\6d478a89026aea4344dbed7e4197e760\transformed\lifecycle-livedata-2.8.7\res
+com.hotelbooking.app-activity-1.9.3-26 C:\Users\Vedant's laptop\.gradle\caches\8.9\transforms\716954324512dd18836d398be7ec4559\transformed\activity-1.9.3\res
+com.hotelbooking.app-fragment-1.8.5-27 C:\Users\Vedant's laptop\.gradle\caches\8.9\transforms\74c6bf92eedd4fb4fcafbf2577164e68\transformed\fragment-1.8.5\res
+com.hotelbooking.app-drawerlayout-1.1.1-28 C:\Users\Vedant's laptop\.gradle\caches\8.9\transforms\75f3ae95f212ee7feb640dd3b1023151\transformed\drawerlayout-1.1.1\res
+com.hotelbooking.app-activity-ktx-1.9.3-29 C:\Users\Vedant's laptop\.gradle\caches\8.9\transforms\7907ed0265e25375964a2671b6f5431e\transformed\activity-ktx-1.9.3\res
+com.hotelbooking.app-appcompat-1.7.0-30 C:\Users\Vedant's laptop\.gradle\caches\8.9\transforms\82f4bac2c9f9c11aae6b54a241049c37\transformed\appcompat-1.7.0\res
+com.hotelbooking.app-lifecycle-viewmodel-ktx-2.8.7-31 C:\Users\Vedant's laptop\.gradle\caches\8.9\transforms\8526a09007a216a76a147e5f365f2613\transformed\lifecycle-viewmodel-ktx-2.8.7\res
+com.hotelbooking.app-navigation-ui-ktx-2.8.4-32 C:\Users\Vedant's laptop\.gradle\caches\8.9\transforms\8ce76ae98e982e2a84ce943bd5b54ea9\transformed\navigation-ui-ktx-2.8.4\res
+com.hotelbooking.app-fragment-ktx-1.8.5-33 C:\Users\Vedant's laptop\.gradle\caches\8.9\transforms\97b7b91197f33a247ff7f314f7bbaa76\transformed\fragment-ktx-1.8.5\res
+com.hotelbooking.app-transition-1.5.0-34 C:\Users\Vedant's laptop\.gradle\caches\8.9\transforms\9c783745e8e07309ce1a2c52048d8c99\transformed\transition-1.5.0\res
+com.hotelbooking.app-core-ktx-1.15.0-35 C:\Users\Vedant's laptop\.gradle\caches\8.9\transforms\aebf1ad10199aa0c233b5370bfb8e9a2\transformed\core-ktx-1.15.0\res
+com.hotelbooking.app-navigation-common-ktx-2.8.4-36 C:\Users\Vedant's laptop\.gradle\caches\8.9\transforms\b05a2a51f069937f134d0012f8c3e4fd\transformed\navigation-common-ktx-2.8.4\res
+com.hotelbooking.app-navigation-runtime-ktx-2.8.4-37 C:\Users\Vedant's laptop\.gradle\caches\8.9\transforms\b6a5a5cf9ef9cd9384c0acf5136fd0b1\transformed\navigation-runtime-ktx-2.8.4\res
+com.hotelbooking.app-sqlite-framework-2.4.0-38 C:\Users\Vedant's laptop\.gradle\caches\8.9\transforms\ba67f132ee6ff0d392cc542f7b5f78e1\transformed\sqlite-framework-2.4.0\res
+com.hotelbooking.app-room-runtime-2.6.1-39 C:\Users\Vedant's laptop\.gradle\caches\8.9\transforms\bff6e137f26049563baed8e52bd65776\transformed\room-runtime-2.6.1\res
+com.hotelbooking.app-lifecycle-viewmodel-release-40 C:\Users\Vedant's laptop\.gradle\caches\8.9\transforms\c022d9c61d6ae6486f8d7d0cbd9b7943\transformed\lifecycle-viewmodel-release\res
+com.hotelbooking.app-savedstate-1.2.1-41 C:\Users\Vedant's laptop\.gradle\caches\8.9\transforms\c3fa92931c7fa79ee5fb04eac05a2604\transformed\savedstate-1.2.1\res
+com.hotelbooking.app-recyclerview-1.3.2-42 C:\Users\Vedant's laptop\.gradle\caches\8.9\transforms\c4edefdc36bb12184467a980a29003d1\transformed\recyclerview-1.3.2\res
+com.hotelbooking.app-sqlite-2.4.0-43 C:\Users\Vedant's laptop\.gradle\caches\8.9\transforms\cdd56aee0d54861deffa4470172f6749\transformed\sqlite-2.4.0\res
+com.hotelbooking.app-lifecycle-runtime-ktx-release-44 C:\Users\Vedant's laptop\.gradle\caches\8.9\transforms\ce42ca59ba6403dafade07ea22e5c301\transformed\lifecycle-runtime-ktx-release\res
+com.hotelbooking.app-lifecycle-runtime-release-45 C:\Users\Vedant's laptop\.gradle\caches\8.9\transforms\d35b19b05ddf2deebd32720e0df32495\transformed\lifecycle-runtime-release\res
+com.hotelbooking.app-navigation-fragment-2.8.4-46 C:\Users\Vedant's laptop\.gradle\caches\8.9\transforms\d6c0dfc5a7bac1a9f4512a09f5622994\transformed\navigation-fragment-2.8.4\res
+com.hotelbooking.app-navigation-fragment-ktx-2.8.4-47 C:\Users\Vedant's laptop\.gradle\caches\8.9\transforms\e1085b09bc22dd8fd9a7237f065c6aea\transformed\navigation-fragment-ktx-2.8.4\res
+com.hotelbooking.app-annotation-experimental-1.4.1-48 C:\Users\Vedant's laptop\.gradle\caches\8.9\transforms\e4cf2c4a3bd9da5ba0d23df6733e2548\transformed\annotation-experimental-1.4.1\res
+com.hotelbooking.app-lifecycle-process-2.8.7-49 C:\Users\Vedant's laptop\.gradle\caches\8.9\transforms\e51b165f7dcd735312b571572f486f50\transformed\lifecycle-process-2.8.7\res
+com.hotelbooking.app-room-ktx-2.6.1-50 C:\Users\Vedant's laptop\.gradle\caches\8.9\transforms\e59f13a5aa9a0c78cbb2be1d2f6c9cc8\transformed\room-ktx-2.6.1\res
+com.hotelbooking.app-viewpager2-1.1.0-beta02-51 C:\Users\Vedant's laptop\.gradle\caches\8.9\transforms\e8f7c508ebf306e1858688831385b81c\transformed\viewpager2-1.1.0-beta02\res
+com.hotelbooking.app-slidingpanelayout-1.2.0-52 C:\Users\Vedant's laptop\.gradle\caches\8.9\transforms\f2c24d57aacc1c3ddf291ab59ac2fd6c\transformed\slidingpanelayout-1.2.0\res
+com.hotelbooking.app-cardview-1.0.0-53 C:\Users\Vedant's laptop\.gradle\caches\8.9\transforms\f45f178b94b82955e29d80e2c5ec12e5\transformed\cardview-1.0.0\res
+com.hotelbooking.app-material-1.12.0-54 C:\Users\Vedant's laptop\.gradle\caches\8.9\transforms\fab79c78b7109fc8a2f754cf1b9a50ca\transformed\material-1.12.0\res
+com.hotelbooking.app-navigation-common-2.8.4-55 C:\Users\Vedant's laptop\.gradle\caches\8.9\transforms\fccda9c0bbf4c49e523a3f90b808ea78\transformed\navigation-common-2.8.4\res
+com.hotelbooking.app-core-runtime-2.2.0-56 C:\Users\Vedant's laptop\.gradle\caches\8.9\transforms\fd51483d896fed9cb9360457d728216a\transformed\core-runtime-2.2.0\res
+com.hotelbooking.app-profileinstaller-1.4.0-57 C:\Users\Vedant's laptop\.gradle\caches\8.9\transforms\fec814c41e43e9e98cbf447c358a6825\transformed\profileinstaller-1.4.0\res

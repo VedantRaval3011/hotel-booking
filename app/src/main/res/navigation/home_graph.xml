@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/home_nav_graph"
+    app:startDestination="@id/homeFragment">
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.hotelbooking.ui.fragments.HomeFragment"
+        android:label="@string/title_home"
+        tools:layout="@layout/fragment_home">
+        <action
+            android:id="@+id/action_homeFragment_to_hotelDetailFragment"
+            app:destination="@id/hotelDetailFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/hotelDetailFragment"
+        android:name="com.hotelbooking.ui.fragments.HotelDetailFragment"
+        android:label="@string/title_hotel_detail"
+        tools:layout="@layout/fragment_hotel_detail">
+        <argument
+            android:name="hotelId"
+            app:argType="string" />
+        <action
+            android:id="@+id/action_hotelDetailFragment_to_newBookingFormFragment"
+            app:destination="@id/newBookingFormFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/newBookingFormFragment"
+        android:name="com.hotelbooking.ui.fragments.NewBookingFormFragment"
+        android:label="@string/title_new_booking"
+        tools:layout="@layout/fragment_booking_form">
+        <argument
+            android:name="hotelId"
+            app:argType="string" />
+        <argument
+            android:name="hotelName"
+            app:argType="string" />
+    </fragment>
+</navigation>
